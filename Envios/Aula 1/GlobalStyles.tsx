@@ -1,0 +1,14 @@
+import { StyleSheet } from 'react-native';
+
+export const GlobalStyles = StyleSheet.create({
+    container: {
+        flex: 1,
+        padding: 20,
+        backgroundColor: "#fff",
+    },
+    
+    profileContainer: {
+        flexDirection: "row",
+        marginTop: 20,
+    },
+});
